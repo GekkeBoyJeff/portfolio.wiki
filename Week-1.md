@@ -1,4 +1,4 @@
-### Progress Update
+# Progress Update
 
 On 20-03-23, I started working on the project using Vite and TypeScript. However, after quite some time, I decided to switch to vanilla JavaScript, Node.js, Express, and EJS. I successfully created a Node.js application with the following features:
 
